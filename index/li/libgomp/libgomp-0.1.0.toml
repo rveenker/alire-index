@@ -1,0 +1,19 @@
+name = "libgomp"
+description = "Library for OpenMP"
+version = "0.1.0"
+
+authors = ["Rob Veenker"]
+maintainers = ["Rob Veenker <veenker@xs4all.nl>"]
+maintainers-logins = ["rveenker"]
+licenses = "GPL-3.0-or-later"
+website = ""
+tags = ["concurrency"]
+
+
+[origin]
+hashes = [
+"sha256:1ff022f874be61edbc6dc3315ad178e1d99b4da36af1c4702d33e7767dd5c283",
+"sha512:e44b983a2f761b7f563765851746b506a166a9412afd1c024aac89c64989804bd5982aa096177749cf7560dd292674afc5a9bf91c85e2082a4ca29ce18500cd9",
+]
+url = "file:D:\\alire\\crates\\libgomp\\libgomp-0.1.0.tgz"
+
